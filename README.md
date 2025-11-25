@@ -38,7 +38,6 @@ Trainable: Classification head only
 Learning Rate: 1e-2 (head)
 Batch Size: 64
 Objective: Learn location patterns in Russian
-Expected F1: 80-85%
 ```
 
 ### **Phase 2: Ukrainian Adaptation** (Epochs 11-20)
